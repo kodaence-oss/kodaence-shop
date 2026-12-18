@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kodaence-oss.github.io/kodaence-shop/sitemap.xml
